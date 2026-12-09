@@ -1,3 +1,4 @@
+add_subdirectory("strings")
 add_subdirectory("arrays")
 add_subdirectory("function-series")
 add_subdirectory("lab01.1")
