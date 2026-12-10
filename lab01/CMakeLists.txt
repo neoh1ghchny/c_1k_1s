@@ -1,3 +1,4 @@
+add_subdirectory("var11-functions")
 add_subdirectory("strings")
 add_subdirectory("arrays")
 add_subdirectory("function-series")
